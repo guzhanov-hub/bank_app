@@ -1,9 +1,15 @@
 Приложение для работы банкомата
-Дамп БД лежит в ?resources/Database/dump-postgres-202512091027.sql
+
+Дамп БД лежит в /resources/Database/dump-postgres-202512091027.sql
+
 Скрипты для сождания базы данных не из дампа:
+
 База данных postgres (дефолтная при установке postgresql)
+
 Имя пользователя postgres
+
 Пароль postgres
+
 -- DROP TABLE public.balance;
 
 CREATE TABLE public.balance (
